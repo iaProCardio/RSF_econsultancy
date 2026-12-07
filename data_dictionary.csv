@@ -1,0 +1,20 @@
+variable;type;values;description
+Exitus;binary;0/1;All-cause death within 365 days of the cardiology appointment (1 = event)
+Time_exitus;numeric;days (0-365);Days from the appointment to death, or to censoring (day 365 or end of follow-up)
+Readmission;binary;0/1;First cardiovascular hospital admission within 365 days of the appointment (1 = event)
+Time_readm;numeric;days (0-365);Days from the appointment to the first cardiovascular admission, or to censoring at the earliest of day 365, death or the end of follow-up
+Age;numeric;years;Age at the appointment
+Sex;binary;0 = man, 1 = woman;Sex
+AF;binary;0 = no, 1 = yes;Atrial fibrillation
+HT;binary;0 = no, 1 = yes;Hypertension
+PAD;binary;0 = no, 1 = yes;Peripheral arterial disease
+Delay;binary;0 = 7 days or less, 1 = more than 7 days;Delay of the appointment with respect to its ideal date (1 if Delay_days > 7)
+Cancer;binary;0 = no, 1 = yes;History of cancer
+Valvulopathy;binary;0 = no, 1 = yes;Valvular heart disease
+CVD;binary;0 = no, 1 = yes;Cerebrovascular disease
+CHD;binary;0 = no, 1 = yes;Coronary heart disease
+HF;binary;0 = no, 1 = yes;Heart failure
+Delay_days;numeric;days (>= 0);Days from the ideal date of the appointment to the appointment (0 if earlier); continuous version of Delay, not a predictor
+Hospital;categorical;H1, H2, H3;Hospital (anonymised code); used only to stratify the train/test split
+Year;integer;2009-2022;Calendar year of the appointment; used only for the temporal validation
+Full_year;binary;0/1;1 if the whole first year after the appointment is observed before the end of follow-up; used only for the temporal validation

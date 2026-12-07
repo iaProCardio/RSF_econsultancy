@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Random survival forests and clinical decision support system for cardiology e-consultation: code"
+type: software
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/iaProCardio/RSF_econsultancy"
+# doi: 10.5281/zenodo.XXXXXXX   (add the DOI assigned by Zenodo)
+keywords:
+  - e-consultation
+  - mortality
+  - readmission
+  - random survival forest
+  - clinical decision support system
+# ORCID of the other authors: add a line  orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  under their names
+authors:
+  - family-names: Morales
+    given-names: Javier
+    affiliation: "i-MInD, Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-6944-7335"
+  - family-names: Cordero
+    given-names: Alberto
+  - family-names: Martínez-Mayoral
+    given-names: Asunción
+    affiliation: "i-MInD, Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-7814-5176"
+  - family-names: Segura
+    given-names: José V.
+    affiliation: "i-MInD, Universidad Miguel Hernández de Elche"
+  - family-names: Cinza-Sanjurjo
+    given-names: Sergio
+  - family-names: Bertomeu-Gonzalez
+    given-names: Vicente
+  - family-names: Otero-Garcia
+    given-names: Oscar
+  - family-names: Rey-Aldana
+    given-names: Daniel
+  - family-names: Arrarte
+    given-names: Vicente
+  - family-names: Mazón
+    given-names: Pilar
+  - family-names: González-Juanatey
+    given-names: José R.
+preferred-citation:
+  type: article
+  title: "Random survival forest models to stratify mortality and cardiovascular hospitalization risk in patients referred to cardiology through e-consultation: the engine of a clinical decision support system"
+  journal: "International Journal of Medical Informatics"
+  year: 2026
+  status: submitted   # update with status, volume, pages and DOI when published
+  authors:
+    - family-names: Morales
+      given-names: Javier
+      orcid: "https://orcid.org/0000-0001-6944-7335"
+    - family-names: Cordero
+      given-names: Alberto
+    - family-names: Martínez-Mayoral
+      given-names: Asunción
+      orcid: "https://orcid.org/0000-0002-7814-5176"
+    - family-names: Segura
+      given-names: José V.
+    - family-names: Cinza-Sanjurjo
+      given-names: Sergio
+    - family-names: Bertomeu-Gonzalez
+      given-names: Vicente
+    - family-names: Otero-Garcia
+      given-names: Oscar
+    - family-names: Rey-Aldana
+      given-names: Daniel
+    - family-names: Arrarte
+      given-names: Vicente
+    - family-names: Mazón
+      given-names: Pilar
+    - family-names: González-Juanatey
+      given-names: José R.
